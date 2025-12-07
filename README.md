@@ -1,4 +1,3 @@
-⭐ README.md for E-Commerce Platform
 🛒 E-Commerce Platform
 
 A full-stack e-commerce application built using Spring Boot, Spring Data JPA, and React (Vite).
